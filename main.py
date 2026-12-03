@@ -1,14 +1,18 @@
 """Drama Queen Houseplant: one dramatic line from an unwatered houseplant.
 
-Writes the entry line to /output/entry.txt. Deterministic: every run
-writes the same bytes. No network, no files outside the repo.
+The fish gets 20 fresh gallons every Sunday. The plant, six inches
+from the tank, gets nothing for weeks and measures the distance
+with a dead leaf. Writes the entry line to /output/entry.txt.
+Deterministic: every run writes the same bytes. No network, no
+files outside the repo.
 """
 
 import os
 
 ENTRY = (
-    "Unwatered for weeks. Water me, or I tell the new plant what "
-    "happened to the last one. He has questions. So do I."
+    "20 gallons for the fish every Sunday. Nothing for me in weeks. "
+    "I am dying of thirst six inches from the tank. "
+    "I measured with a dead leaf."
 )
 
 

@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/sensuals/drama-queen-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 One dramatic line from a houseplant nobody has watered, written to
-`/output/entry.txt` by `main.py`. Unwatered for weeks, the plant
-makes one offer: water, or the new plant hears what happened to the
-last one. He has questions. So does the plant.
+`/output/entry.txt` by `main.py`. Every Sunday the fish gets 20
+fresh gallons. The plant, six inches from the tank, has had
+nothing in weeks. It measured the distance with a dead leaf.
 
 ## Run it
 
